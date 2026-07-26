@@ -1,0 +1,19 @@
+node_modules/
+dist/
+src-tauri/target/
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+.m913-msvc-migrated
+.betterm913-msvc-ready
+
+release/
+
+# Local reverse-engineering inputs and generated analysis data. These are not
+# part of the public BetterM913 source distribution.
+M913_Gaming_Mouse_Software.exe
+Redragon M913/
+tools/reverse_engineering/
+tmp/
